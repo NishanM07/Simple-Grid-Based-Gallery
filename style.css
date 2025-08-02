@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #401e1b;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.gallery {
+  text-align: center;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 300px;
+  margin: 10px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* Media Queries */
+
+/* Small screens (mobile) - 1 column */
+@media (max-width: 599px) {
+  .gallery img {
+    max-width: 100%;
+  }
+}
+
+/* Medium screens (tablet) - 2 columns */
+@media (min-width: 600px) and (max-width: 899px) {
+  .gallery img {
+    max-width: 45%;
+  }
+}
+
+/* Large screens (desktop) - 3 columns */
+@media (min-width: 900px) {
+  .gallery img {
+    max-width: 30%;
+  }
+}
